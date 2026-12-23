@@ -1,0 +1,11 @@
+:root {
+  --background: #ffffff;
+  --text: #1d2330;
+  --border: #d5d9e2;
+}
+
+:root[data-theme="dark"] {
+  --background: #14171f;
+  --text: #e8eaf0;
+  --border: #363c4a;
+}
